@@ -33,7 +33,7 @@
             statusDiv.innerText = "Processing through Notary...";
 
             try {
-                const response = await fetch('https://ioa-backend-2pm8kkzvg-bigman101101s-projects.vercel.app/api', {
+                const response = await fetch('https://ioa-backend.vercel.app/api', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ userIntent: intent })
